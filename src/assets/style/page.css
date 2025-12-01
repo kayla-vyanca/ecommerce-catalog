@@ -1,0 +1,288 @@
+:root {
+  --women-bg: #FDE2FF;
+  --women-accent: #720060;
+
+  --men-bg: #D6E6FF;
+  --men-accent: #002772;
+
+  --unavailable-bg: #DCDCDC;
+
+  --text-dark: #3F3F3F;
+  --text-black: #1E1E1E;
+  --text-gray: #DCDCDC;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Main Layout */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.product-card {
+  display: flex;
+  gap: 30px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--text-dark);
+  width: 100%;
+  max-width: 900px;
+}
+
+.image-wrapper {
+  flex: 1;         
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image {
+  width: 100%;
+  max-width: 320px;
+  object-fit: contain;
+}
+
+.details {
+  flex: 1;        
+  display: flex;
+  flex-direction: column;
+}
+
+.information-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0 15px;
+}
+
+.category {
+  color: var(--text-dark);
+  font-size: 14px;
+}
+
+.rating {
+  margin: 6px 0 15px;
+  color: var(--text-dark);
+  font-size: 14px;
+}
+
+.dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-left: 3px;
+  background: #DCDCDC;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+  color: var(--text-dark);
+}
+
+.divider-line {
+  margin: 30px 0 10px;
+}
+
+.buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+
+/* Men Page */
+.men-page {
+  background: var(--men-bg);
+}
+
+.men-card .title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: var(--men-accent);
+}
+
+.men-card .dot.active {
+  background: var(--men-accent);
+}
+
+.men-card .price {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--men-accent);
+}
+
+.men-card .buy-btn {
+  padding: 8px 20px;
+  background: var(--men-accent);
+  border: 1px solid var(--men-accent);
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  color: #fff;
+}
+
+.men-card .next-btn {
+  padding: 8px 20px;
+  background: #fff;
+  border: 2px solid var(--men-accent);
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  color: var(--men-accent);
+}
+
+.men-card .next-btn:hover {
+  background: var(--men-accent);
+  color: #fff;
+}
+
+/* Women Page */
+.women-page {
+  background: var(--women-bg);
+}
+
+.women-card .title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: var(--women-accent);
+}
+
+.women-card .dot.active {
+  background: var(--women-accent);
+}
+
+.women-card .price {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--women-accent);
+}
+
+.women-card .buy-btn {
+  padding: 8px 20px;
+  background: var(--women-accent);
+  border: 1px solid var(--women-accent);
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  color: #fff;
+}
+
+.women-card .next-btn {
+  padding: 8px 20px;
+  background: #fff;
+  border: 2px solid var(--women-accent);
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  color: var(--women-accent);
+}
+
+.women-card .next-btn:hover {
+  background: var(--women-accent);
+  color: #fff;
+}
+
+/* Unavailable Page */
+.unavailable-page {
+  background: var(--unavailable-bg);
+}
+
+.unavailable-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  width: 100%;
+}
+
+.unavailable-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--text-dark);
+  text-align: center;
+}
+
+.emoji-wrapper {
+  width: 180px;
+  display: flex;
+  justify-content: center;
+}
+
+.sad-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.unavailable-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.unavailable-card .next-btn {
+  padding: 8px 20px;
+  background: #fff;
+  border: 2px solid var(--text-dark);
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  color: var(--text-dark);
+}
+
+.unavailable-text {
+  margin: 30px 0 20px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.unavailable-card .next-btn:hover {
+  background: var(--text-dark);
+  color: #fff;
+}
+
+/* Women + Men Card Responsive */
+@media (max-width: 600px) {
+  .product-card {
+    flex-direction: column;
+  }
+
+  .image-wrapper, 
+  .details {
+    flex: none;
+    width: 100%;
+  }
+}
+
