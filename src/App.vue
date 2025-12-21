@@ -2,7 +2,7 @@
   <div :class="['page-wrapper', pageClass]">
 
       <header class="app-header">
-        <img src="@/assets/logo.png" alt="Logo" class="app-logo" />
+        <img src="@/assets/logo-core.png" alt="Logo" class="app-logo" />
         <h1 class="app-title">E-Commerce Catalog</h1>
       </header>
 
