@@ -281,6 +281,23 @@ body,
   color: #fff;
 }
 
+/* Header */
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+}
+
+.app-logo {
+  width: 40px;
+  height: auto;
+}
+
+.app-title {
+  font-size: 20px;
+  font-weight: bold;
+}
 
 /* Responsive Layout */
 @media (max-width: 768px) {
