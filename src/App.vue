@@ -1,6 +1,5 @@
 <template>
   <div :class="['page-wrapper', pageClass]">
-    <div class="cardt">
 
       <component
         :is="currentComponent"
@@ -9,7 +8,6 @@
         @next="nextProduct"
       />
 
-    </div>
   </div>
 </template>
 
